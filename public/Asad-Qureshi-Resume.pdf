@@ -1,0 +1,42 @@
+
+
+ASAD QURESHI
++91 7974879006|  100asadqureshi@gmail.com|  linkedin.com/in/asad-qureshi-0894b8305|
+github.com/Asad-Qureshi-Programmer
+PROFILE
+Dedicated Full Stack Web Developer skilled in the MERN Stack, pursuing a Bachelor of Technology in Computer
+Science & Engineering at Jabalpur Engineering College.
+SKILLS
+Languages: C++
+Frontend: React.js, Tailwind CSS
+Backend & Database: Node.js, Express.js, REST APIs, MongoDB, SQL
+Tools & Libraries: Git, GitHub, Postman, Mongoose
+Core Subjects: Object Oriented Programming, DBMS
+WORK EXPERIENCE
+ShipSathiApril 2026 – June 2026
+MERN Stack Developer Intern – [Offer Letter]
+•  Built  Super  Admin  access  control  to  lock  confidential  features  like  Wallets,  eKYC,  and  logs,  using  server-
+verified checks to prevent users from bypassing security via local storage.
+•  Engineered a client-side debounced auto-save and draft recovery mechanism for complex multi-step order
+forms, mitigating session loss and reducing cart/order drop-offs by 25%.
+•  Validated API payloads via Joi schemas, optimized tables with server-side pagination (40% faster loads), and
+managed Git feature branches, PR reviews, and conflict resolutions. Used Jira for task tracking.
+PROJECTS
+WebL – AI React App Generator [Live Link]Team Project
+•  Built a MERN platform using Gemini API to generate full-stack, multi-file React applications from natural lan-
+guage prompts.
+•  Used  Babel  AST  parsing  and  iframe  postMessage  sync  to  enable  click-to-inspect,  instantly  highlighting  a
+preview element’s source code in Monaco Editor.
+•  Implemented user authentication and secured backend API endpoints using Clerk middleware and JWT bearer
+tokens.
+Keepit – Cloud File Storage Platform [Live Link]
+Personal Project
+•  Built a full-stack file storage app featuring JWT auth, shareable folder links, and responsive live previews for
+PDFs, Office docs, media, and code files.
+•  Enforced strict file-ownership rules so users in shared folders can only delete their own uploads, while design-
+ing and validating RESTful MongoDB endpoints via Postman.
+EDUCATION
+Jabalpur Engineering CollegeJabalpur, MP, India
+Bachelor of Technology in Computer Science & Engineering2023 – 2027
+Indian Institute of Technology Madras [Certificate]Chennai, TN, India
+Foundation Level in ProgrammingJan 2024 - Dec 2024
