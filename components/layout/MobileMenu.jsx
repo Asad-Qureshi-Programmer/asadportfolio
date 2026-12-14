@@ -80,7 +80,7 @@ export default function MobileMenu({ items, linkClassName }) {
       </summary>
       <nav
         aria-label="Mobile"
-        className="absolute top-12 right-0 flex w-44 flex-col gap-1 rounded-2xl border border-white/12 bg-surface/85 p-2 shadow-xl shadow-black/40 backdrop-blur-2xl"
+        className="absolute top-12 right-0 flex w-44 flex-col gap-1 rounded-2xl border border-white/12 bg-surface p-2 shadow-xl shadow-black/40 backdrop-blur-2xl"
       >
         {items.map((item) => (
           <Link
