@@ -4,7 +4,7 @@ export const profile = {
   name: 'Asad Qureshi',
   shortName: 'AQ',
   role: 'Full Stack Developer',
-  location: 'Jabalpur, India',
+  location: 'Indore, Madhya Pradesh, India',
   roles: ['websites that bring in customers.', 'online tools that save time.', 'apps people enjoy using.', 'systems that keep data safe.'],
   headline:
     'I am a full stack developer who turns ideas into websites, apps and dashboards that are easy to use, reliable and ready to grow with your business.',

@@ -6,6 +6,7 @@ const securityHeaders = [
 ]
 
 const nextConfig = {
+  allowedDevOrigins: ['10.96.180.45'],
   async headers() {
     return [{ source: '/:path*', headers: securityHeaders }]
   },

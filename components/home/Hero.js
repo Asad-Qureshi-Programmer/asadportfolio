@@ -13,8 +13,9 @@ export default function Hero() {
       className="mx-auto grid w-full max-w-7xl grid-cols-1 gap-4 px-6 pt-8 pb-4 md:grid-cols-6 md:px-10 md:pt-10"
     >
       <SpotlightCard
+        automatic
         style={{ '--delay': '0ms' }}
-        className="enter flex min-h-[28rem] flex-col justify-between gap-12 p-8 md:col-span-4 md:row-span-2 md:p-12"
+        className="enter flex min-h-112 flex-col justify-between gap-12 p-8 md:col-span-4 md:row-span-2 md:p-12"
       >
         <div className="flex flex-wrap gap-2">
           <span className="rounded-full bg-raised px-4 py-1.5 text-sm text-muted">Full stack developer</span>
